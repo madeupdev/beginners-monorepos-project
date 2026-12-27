@@ -7,6 +7,8 @@
     "pnpm": "12"
   },
   "scripts": {
+    "dev": "pnpm --filter delivery-preview run dev",
+    "build": "pnpm --filter delivery-preview run build",
     "report": "node apps/delivery-report/report.js",
     "lecture": "node scripts/lecture.mjs"
   }
