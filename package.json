@@ -1,0 +1,12 @@
+{
+  "name": "monorepo-guide",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "engines": {
+    "node": "26.15.1",
+    "pnpm": "12"
+  },
+  "scripts": {
+    "lecture": "node scripts/lecture.mjs"
+  }
+}
