@@ -7,6 +7,7 @@
     "pnpm": "12"
   },
   "scripts": {
+    "report": "node apps/delivery-report/report.js",
     "lecture": "node scripts/lecture.mjs"
   }
 }

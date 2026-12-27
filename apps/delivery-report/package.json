@@ -4,5 +4,8 @@
   "type": "module",
   "scripts": {
     "start": "node report.js"
+  },
+  "dependencies": {
+    "@monorepo-guide/delivery-window": "workspace:*"
   }
 }

@@ -8,6 +8,10 @@ importers:
 
   .: {}
 
-  apps/delivery-report: {}
+  apps/delivery-report:
+    dependencies:
+      '@monorepo-guide/delivery-window':
+        specifier: workspace:*
+        version: link:../../packages/delivery-window
 
   packages/delivery-window: {}
