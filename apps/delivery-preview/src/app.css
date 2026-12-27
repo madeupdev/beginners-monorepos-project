@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #182334;
+  font-family: "Avenir Next", Arial, sans-serif;
+  font-size: 32px;
+}
+
+main {
+  padding: 64px;
+}
+
+h1 {
+  margin: 0 0 32px;
+  font-size: 64px;
+  line-height: 1.1;
+}
+
+p {
+  margin: 0 0 16px;
+}
+
+.estimate {
+  color: #245bdb;
+  font-size: 40px;
+  font-weight: 600;
+}

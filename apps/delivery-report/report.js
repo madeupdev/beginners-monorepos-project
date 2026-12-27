@@ -1,3 +1,6 @@
+import plur from "plur";
 import { formatDeliveryWindow } from "@monorepo-guide/delivery-window";
 
-console.log(formatDeliveryWindow(2, 4));
+const parcels = 3;
+
+console.log(`${parcels} ${plur("parcel", parcels)}. ${formatDeliveryWindow(2, 4)}`);
