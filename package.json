@@ -7,6 +7,10 @@
     "pnpm": "12"
   },
   "scripts": {
-    "lecture": "node scripts/lecture.mjs"
+    "lecture": "node scripts/lecture.mjs",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
   }
 }
