@@ -10,6 +10,9 @@ importers:
 
   apps/delivery-preview:
     dependencies:
+      '@monorepo-guide/delivery-window':
+        specifier: workspace:*
+        version: link:../../packages/delivery-window
       react:
         specifier: 19.2.4
         version: 19.2.4
