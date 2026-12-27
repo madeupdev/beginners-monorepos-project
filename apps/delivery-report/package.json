@@ -6,7 +6,7 @@
     "start": "node report.js"
   },
   "dependencies": {
-    "@monorepo-guide/delivery-window": "workspace:*",
+    "@monorepo-guide/delivery-window": "*",
     "plur": "7.0.0"
   }
 }
