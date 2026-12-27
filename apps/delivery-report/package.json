@@ -1,0 +1,8 @@
+{
+  "name": "delivery-report",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node report.js"
+  }
+}
